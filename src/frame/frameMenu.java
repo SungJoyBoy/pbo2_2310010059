@@ -41,6 +41,7 @@ public class frameMenu extends javax.swing.JFrame {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
+        jLabel1.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
         jLabel1.setText("TABEL");
 
         btnpersyaratan.setText("PERSYARATAN");

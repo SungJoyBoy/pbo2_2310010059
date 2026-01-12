@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="612" pageHeight="792" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="f5ff7431-5a58-40a9-ba33-08947fccc392">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="53"/>
+	<queryString language="SQL">
+		<![CDATA[select * from tbl_profil;]]>
+	</queryString>
+	<field name="id_profil" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="visi" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="misi" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="phone" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="email" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="alamat" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="fb" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="ig" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="struktur" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="alamat_jalan" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="215" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="0" width="100" height="20" uuid="4a024a53-efab-46d9-acf2-5af52c77fb8b"/>
+				<text><![CDATA[id_profil]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="20" width="100" height="20" uuid="5559c4ca-b767-49ce-a66f-e5891cdb53b0"/>
+				<text><![CDATA[visi]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="40" width="100" height="20" uuid="e0986213-876d-43a3-ae15-d1c2b5e76e16"/>
+				<text><![CDATA[misi]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="60" width="100" height="20" uuid="89b9ef23-e4d7-4996-ba16-72aa310fc519"/>
+				<text><![CDATA[phone]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="80" width="100" height="20" uuid="602c1dbc-16e9-4b9b-943a-43fe51f1e46d"/>
+				<text><![CDATA[email]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="100" width="100" height="20" uuid="9d511749-f2aa-476e-aa2b-5a1b78cdf12e"/>
+				<text><![CDATA[alamat]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="120" width="100" height="20" uuid="3d0b0f81-7bbf-4ac5-ae18-a87b1cd23bfb"/>
+				<text><![CDATA[fb]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="140" width="100" height="20" uuid="391ddb1c-8725-4182-b486-a2fe0a48c199"/>
+				<text><![CDATA[ig]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="160" width="100" height="20" uuid="2ca7a07e-3181-419a-8efc-be5bac9df7b3"/>
+				<text><![CDATA[struktur]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="180" width="100" height="20" uuid="79999c33-7e9d-4b0e-b95d-2c74085b8d0c"/>
+				<text><![CDATA[alamat_jalan]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="213" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="0" width="572" height="20" uuid="6556992c-5ba5-4cd4-8722-87eb9130b5a2"/>
+				<textFieldExpression><![CDATA[$F{id_profil}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="0" y="20" width="572" height="20" uuid="d3582dd5-8107-409c-a49d-95d8e79dda91"/>
+				<textFieldExpression><![CDATA[$F{visi}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="0" y="40" width="572" height="20" uuid="137c04cd-ccf3-4804-aac9-cd6d6261b94d"/>
+				<textFieldExpression><![CDATA[$F{misi}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="0" y="60" width="572" height="20" uuid="b95be195-d4ec-4cd4-81b1-b5e4298dddbc"/>
+				<textFieldExpression><![CDATA[$F{phone}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="0" y="80" width="572" height="20" uuid="f2a26e1d-93b7-4c46-97de-dc3dfec608e1"/>
+				<textFieldExpression><![CDATA[$F{email}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="0" y="100" width="572" height="20" uuid="a94d2bb2-41bd-4171-a760-c6a773cda377"/>
+				<textFieldExpression><![CDATA[$F{alamat}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="0" y="120" width="572" height="20" uuid="10fed688-4e86-4478-83aa-96910c2e51b0"/>
+				<textFieldExpression><![CDATA[$F{fb}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="0" y="140" width="572" height="20" uuid="987b2d21-ad73-4427-b784-9d95043269ac"/>
+				<textFieldExpression><![CDATA[$F{ig}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="0" y="160" width="572" height="20" uuid="5205baa9-1836-4aef-ae6a-3cacd28d10b7"/>
+				<textFieldExpression><![CDATA[$F{struktur}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="0" y="180" width="572" height="20" uuid="ab82bffe-8605-4e03-a845-05a3ad286c0c"/>
+				<textFieldExpression><![CDATA[$F{alamat_jalan}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>
